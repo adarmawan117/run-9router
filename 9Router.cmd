@@ -23,11 +23,11 @@ if %errorLevel% equ 0 (
     )
 )
 
-:: 3. Jalankan script otomatisasi (Bypass password, start 9Router & MITM proxy)
+:: 3. Jalankan script otomatisasi (Toggle Start/Stop 9Router & MITM proxy)
 "%NODE_EXE%" "%~dp0auto-mitm.js"
 if %errorLevel% neq 0 (
     echo.
-    echo [GAGAL] Terjadi kendala saat menyalakan 9Router / MITM.
+    echo [GAGAL] Terjadi kendala saat memproses 9Router / MITM.
     pause
     exit /b 1
 )

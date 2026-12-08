@@ -336,14 +336,14 @@ html_content = f"""<!DOCTYPE html>
     </h1>
     
     <p class="subtitle">
-      One-Click Background Launcher, Auto Password Bypass<br>
-      &amp; MITM Proxy Enabler for Google Antigravity
+      One-Click Start/Stop Toggle, Auto Password Bypass<br>
+      &amp; Dynamic Desktop Icon for Google Antigravity
     </p>
 
     <div class="badge-row">
       <div class="feature-pill pill-instant">
         <span class="dot dot-orange"></span>
-        1-Click Auto Run
+        1-Click Start/Stop
       </div>
       <div class="feature-pill pill-bypass">
         <span class="dot dot-green"></span>
@@ -393,11 +393,14 @@ html_content = f"""<!DOCTYPE html>
         <div><span class="cli-step">[2/4]</span> Mengatur bypass password (requireLogin: false)... <span class="cli-status-green">SUKSES</span></div>
         <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Login dashboard dinonaktifkan (bebas buka web tanpa password).</div>
 
-        <div><span class="cli-step">[3/4]</span> Menyiapkan MITM Proxy untuk Antigravity... <span class="cli-status-green">SERVER SEDANG BERJALAN</span></div>
+        <div><span class="cli-step">[3/4]</span> Menyiapkan MITM Proxy untuk Antigravity...</div>
+        <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Memulai MITM Server (Port 443)...</div>
+        <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Mengaktifkan DNS redirection untuk Antigravity...</div>
 
-        <div><span class="cli-step">[4/4]</span> Memverifikasi status akhir MITM Proxy... <span class="cli-status-green">SIAP!</span></div>
+        <div><span class="cli-step">[4/4]</span> Memverifikasi status akhir MITM Proxy... &nbsp;<span class="cli-status-green">SIAP!</span></div>
         <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Status: <span class="cli-subtext-white">MITM Server Running (PID: 15324)</span></div>
         <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Antigravity DNS: <span class="cli-status-green">AKTIF (cloudcode-pa redirected ke 127.0.0.1)</span></div>
+        <div class="cli-subtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt; Icon Desktop: <span class="cli-status-green">Diubah ke mode STOP (klik lagi untuk stop)</span></div>
 
         <div class="cli-separator">====================================================</div>
         <div class="cli-success-title">[SUKSES] Antigravity &amp; 9Router siap digunakan!</div>
